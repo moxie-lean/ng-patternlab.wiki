@@ -19,8 +19,8 @@
 ```
     Controller: 
     vm.gfParserMethodOverrides = {
-      select: cbSelectParse,
-      email: cbEmailParse,
+      'select': cbSelectParse,
+      'email': cbEmailParse,
       ...
     }
 
