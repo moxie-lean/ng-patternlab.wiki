@@ -37,10 +37,12 @@
     * This _does_ present some issues though - how would the component enforce correct input naming, validation etc.
     * Another way would be to allow input type overrides, this could be similar to the above, but perhaps, rather than a method-map, have an input-map, so:
 
+
 ```
     Markup:
     <form ln-o-gravity-form="{{vm.formId}}" ln-input-map={{vm.gfParserInputOverrides}}" ln-load-from-api="true"></form>
 ```
+
 
 ```
     Controller:
