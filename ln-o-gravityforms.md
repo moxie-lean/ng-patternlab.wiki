@@ -12,16 +12,16 @@
     * This _may_ look like the following:
 
 ```
+    Markup: 
     <form ln-o-gravity-form="{{vm.formId}}" ln-method-map={{vm.gfParserMethodOverrides}}" ln-load-from-api="true"></form>
 ```
 
-    * Where `vm.gfParserMethodOverrides` is a reference to a controller parameter that maps input types to methods, e.g:
-
 ```
-   vm.gfParserMethodOverrides = {
-    select: customSelectParse,
-    email: customEmailParse
-   }
+    Controller: 
+    vm.gfParserMethodOverrides = {
+      select: customSelectParse,
+      email: customEmailParse
+    }
 ```
 
    * `customSelectParse` in this case, could be a controller method that a developer defines to parse the HTML for any 'select' elements on a particular form, so that custom HTML can be created per-input-type as required. 
