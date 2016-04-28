@@ -33,9 +33,9 @@
     ...
 ```
 
-    * `cbSelectParse` in this case, could be a controller method that a developer defines to parse the HTML for any 'select' elements on a particular form, so that custom HTML can be created per-input-type as required. 
-    * This _does_ present some issues though - how would the component enforce correct input naming, validation etc.
-    * Another way would be to allow input type overrides, this could be similar to the above, but perhaps, rather than a method-map, have an input-map, so:
+* `cbSelectParse` in this case, could be a controller method that a developer defines to parse the HTML for any 'select' elements on a particular form, so that custom HTML can be created per-input-type as required. 
+* This _does_ present some issues though - how would the component enforce correct input naming, validation etc.
+* Another way would be to allow input type overrides, this could be similar to the above, but perhaps, rather than a method-map, have an input-map, so:
 
 
 ```
@@ -53,10 +53,10 @@
     }
 ```
 
-    * There some complexities and compromises in this approach: 
-        * How would a developer pass any extra parameters to the component? 
-        * Would it need a set of properties and some template markup passed through? 
-        * The component would simply replace the original input and leave it in place as far as form structure goes
-        * Validation etc would all still be 'default' component behaviour
+* There some complexities and compromises in this approach: 
+    * How would a developer pass any extra parameters to the component? 
+    * Would it need a set of properties and some template markup passed through? 
+    * The component would simply replace the original input and leave it in place as far as form structure goes
+    * Validation etc would all still be 'default' component behaviour
 
 On balance, the second of the two approaches may be easier, 
