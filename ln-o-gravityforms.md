@@ -19,9 +19,18 @@
 ```
     Controller: 
     vm.gfParserMethodOverrides = {
-      select: customSelectParse,
-      email: customEmailParse
+      select: cbSelectParse,
+      email: cbEmailParse,
+      ...
     }
+
+    function cbSelectParse(data) { 
+      var _html = '';
+      // Take care of parsing the field data add your custom markup to the `_html` variable and return it
+      return _html;
+    }
+
+    ...
 ```
 
-   * `customSelectParse` in this case, could be a controller method that a developer defines to parse the HTML for any 'select' elements on a particular form, so that custom HTML can be created per-input-type as required. 
+   * `cbSelectParse` in this case, could be a controller method that a developer defines to parse the HTML for any 'select' elements on a particular form, so that custom HTML can be created per-input-type as required. 
