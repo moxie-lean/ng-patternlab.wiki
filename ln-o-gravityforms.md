@@ -6,8 +6,6 @@
 
 * Finish implementing paged form rendering and logic
 * Create paging indicators for the above
-* Change confirmation and validation rendering to use ng-show/hide or ng-if on the main form body and the relevant blocks to enable use of ng-animate for posh transitions
-* Migrate to ng-model for form data gathering and to make use of ngPristine, touched, invalid etc for validation prior to submission
 * Investigate implementing some kind of 'element-parser override' system, or 'input type override', where a developer can provide methods to render specific input types at the component config level and per-form to enable use of custom directives etc in forms.
     * The 'element-parser override' _may_ look like the following:
 
