@@ -6,6 +6,7 @@
 
 * Finish implementing paged form rendering and logic
 * Create paging indicators for the above
+* To be able to override the main form template
 * Investigate implementing some kind of 'input type override', where a developer can provide methods to render specific input types at the component config level and per-form to enable use of custom directives etc in forms, so:
 
 
